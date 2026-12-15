@@ -12,7 +12,7 @@ CREATE TABLE categories(
     description text
 );
 -- tablau 2 transaction
-CREATE TABLE transaction(
+CREATE TABLE transactions(
     id int AUTO_INCREMENT PRIMARY key,
     amount decimal(9,2) not null check(amount > 0),
     description text not null,
