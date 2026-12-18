@@ -18,6 +18,6 @@ CREATE TABLE transactions (
     description text not null,
     type enum('income', 'expense') not null,
     transaction_date date not null,
-    categories_id INT not null,
+    category_id INT not null,
     FOREIGN key (categories_id) REFERENCES categories (id)
 );
